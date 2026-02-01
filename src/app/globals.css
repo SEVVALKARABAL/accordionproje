@@ -1,42 +1,60 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
 * {
   box-sizing: border-box;
-  padding: 0;
+}
+
+body {
   margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background-color: #f1f5f9; /* açık mavi-gri */
+  color: #0f172a;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+.container {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 0 16px;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e40af; /* mavi başlık */
+}
+
+/* Accordion */
+
+.accordion {
+  background-color: #ffffff;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.accordion-btn {
+  width: 100%;
+  background: #2563eb; /* mavi buton */
+  color: white;
+  border: none;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.accordion-btn span {
+  font-size: 24px;
+}
+
+.accordion-content {
+  padding: 20px;
+  background-color: #eff6ff; /* açık mavi içerik */
+  color: #1e293b;
+  line-height: 1.6;
+  border-radius: 0 0 8px 8px;
 }
